@@ -15,3 +15,5 @@ MANIFEST
 !.gitignore
 !.travis.yml
 !.isort.cfg
+config.bat
+node_modules
